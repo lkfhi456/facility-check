@@ -1,0 +1,7 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+*.json.bak
+점검판정결과/
+~$*
